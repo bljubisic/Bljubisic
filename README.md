@@ -13,7 +13,7 @@
 ### My GitHub Stats
 <p align="center">
 <img width="55%" src="https://github-stats-extended.vercel.app/api?username=bljubisic&theme=dark"/>
-<img width="32%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=bljubisic&layout=compact&langs_count=10&theme=dark"/>
+<img width="32%" src="https://github-readme-stats-extended.vercel.app/api/top-langs/?username=bljubisic&layout=compact&langs_count=10&theme=dark"/>
 </p>
   
 <p align="center">
